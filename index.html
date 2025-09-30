@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Viagem para Paris</title>
+</head>
+<body>
+    <main>
+       
+          <div class="passo ativo" id="passo-0">
+            <img src="img/paris-inicio.png" alt="">
+            <p>Você chega em Paris, a Cidade Luz! Onde deseja começar sua aventura?</p>
+            <button class="btn-proximo" data-proximo="1">Visitar a Torre Eiffel</button>
+            <button class="btn-proximo" data-proximo="2">Passear pelo Rio Sena</button>
+        </div>
+        
+        <div class="passo" id="passo-1">
+            <img src="img/paris-eiffel.png" alt="">
+            <p>A Torre Eiffel é imponente! Você pode subir até o topo ou apenas admirar a vista do chão.</p>
+            <button class="btn-proximo" data-proximo="3">Subir até o topo</button>
+            <button class="btn-proximo" data-proximo="4">Apreciar de baixo com um piquenique</button>
+        </div>
+       
+         <div class="passo" id="passo-2">
+            <img src="img/paris-sena.png" alt="">
+            <p>No Rio Sena, os barcos iluminados oferecem passeios inesquecíveis. O que deseja fazer?</p>
+            <button class="btn-proximo" data-proximo="5">Passeio de barco noturno</button>
+            <button class="btn-proximo" data-proximo="6">Caminhar pelas margens do rio</button>
+        </div>
+        
+          <div class="passo" id="passo-3">
+            <img src="img/paris-vista.png" alt="">
+            <p>No topo da Torre Eiffel, você tem uma vista incrível da cidade. Um momento inesquecível!</p>
+            <button class="btn-proximo" data-proximo="7">Continuar com a viagem</button>
+        </div>
+        
+          <div class="passo" id="passo-4">
+            <img src="img/paris-piquenique.png" alt="">
+            <p>Você faz um piquenique nos jardins próximos, com croissants e queijo francês.</p>
+            <button class="btn-proximo" data-proximo="7">Continuar com a viagem</button>
+        </div>
+        
+         <div class="passo" id="passo-5">
+            <img src="img/paris-barco.png" alt="">
+            <p>O passeio de barco revela Paris iluminada, com reflexos mágicos no Rio Sena.</p>
+            <button class="btn-proximo" data-proximo="7">Continuar com a viagem</button>
+        </div>
+        
+          <div class="passo" id="passo-6">
+            <img src="img/paris-margens.png" alt="">
+            <p>Você caminha pelas margens do Sena, admirando artistas de rua e livrarias charmosas.</p>
+            <button class="btn-proximo" data-proximo="7">Continuar com a viagem</button>
+        </div>
+
+         
+        <div class="passo" id="passo-7">
+            <img src="img/paris-voltar.png" alt="">
+            <p>Depois de momentos inesquecíveis em Paris, você retorna para casa com lembranças especiais.</p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar viagem</button>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
